@@ -1,0 +1,794 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>海角电影_海角电影在线观看_海角电影资源推荐</title>
+<meta name="description" content="海角电影官方品牌站，汇集海角电影精选片单、幕后资讯与观影指南，提供清晰分类、在线观看入口及社区互动体验。">
+<meta name="keywords" content="海角电影,海角电影在线观看,海角电影资源,海角电影推荐">
+<meta name="author" content="海角电影">
+<meta property="og:title" content="海角电影_海角电影在线观看_海角电影资源推荐">
+<meta property="og:description" content="海角电影精选片单、幕后资讯与观影指南，一站式了解海角电影。">
+<meta property="og:type" content="website">
+<link rel="canonical" href="https://www.haijiao-dianying.example/">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "海角电影",
+  "url": "https://www.haijiao-dianying.example/",
+  "description": "海角电影精选片单、幕后资讯与观影指南",
+  "inLanguage": "zh-CN",
+  "publisher": {
+    "@type": "Organization",
+    "name": "海角电影",
+    "logo": "https://www.haijiao-dianying.example/logo.png"
+  }
+}
+</script>
+<style>
+:root{
+  --primary:#0f5e6b;
+  --primary-dark:#0a434d;
+  --primary-light:#1c8a9c;
+  --accent:#e0a24a;
+  --bg:#f4f7f8;
+  --surface:#ffffff;
+  --ink:#1c2a2e;
+  --ink-soft:#4c6268;
+  --line:#dbe4e6;
+  --radius:14px;
+  --shadow:0 6px 24px rgba(15,94,107,.10);
+  --shadow-lg:0 14px 40px rgba(15,94,107,.18);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Microsoft YaHei","Helvetica Neue",Arial,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:1rem;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--primary);text-decoration:none}
+a:hover,a:focus{color:var(--primary-light)}
+:focus-visible{outline:3px solid var(--accent);outline-offset:3px;border-radius:6px}
+.container{width:min(1180px,92vw);margin:0 auto}
+
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:60;
+  background:rgba(255,255,255,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.85rem 0}
+.logo{font-size:1.35rem;font-weight:800;letter-spacing:.5px;color:var(--primary-dark)}
+.logo span{color:var(--accent)}
+.main-nav ul{list-style:none;display:flex;gap:1.6rem;margin:0;padding:0}
+.main-nav a{
+  font-size:.95rem;color:var(--ink-soft);font-weight:600;padding:.35rem 0;
+  border-bottom:2px solid transparent;transition:color .2s,border-color .2s;
+}
+.main-nav a:hover,.main-nav a:focus{color:var(--primary);border-bottom-color:var(--accent)}
+.nav-toggle{
+  display:none;background:var(--primary);border:0;color:#fff;font-size:1.1rem;
+  padding:.5rem .8rem;border-radius:10px;cursor:pointer;
+}
+.nav-toggle:hover{background:var(--primary-dark)}
+
+/* hero */
+.hero{
+  position:relative;color:#fff;overflow:hidden;
+  background:linear-gradient(120deg,#0a434d 0%,#0f5e6b 45%,#1c8a9c 100%);
+}
+.hero::after{
+  content:"";position:absolute;inset:0;
+  background:radial-gradient(circle at 78% 18%,rgba(224,162,74,.28),transparent 55%);
+  pointer-events:none;
+}
+.hero-inner{
+  position:relative;z-index:2;display:grid;grid-template-columns:1.15fr .85fr;
+  gap:2rem;align-items:center;padding:4.5rem 0;
+}
+.hero h1{font-size:clamp(1.9rem,4.4vw,3rem);line-height:1.25;margin:0 0 1rem;font-weight:800}
+.hero h1 em{font-style:normal;color:var(--accent)}
+.hero p{font-size:1.05rem;color:#e3f1f3;margin:0 0 1.8rem;max-width:34rem}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.9rem}
+.btn{
+  display:inline-flex;align-items:center;gap:.45rem;padding:.72rem 1.5rem;
+  border-radius:999px;font-weight:700;font-size:.98rem;cursor:pointer;
+  border:2px solid transparent;transition:transform .18s,box-shadow .18s,background .18s;
+}
+.btn-primary{background:var(--accent);color:#20160a}
+.btn-primary:hover,.btn-primary:focus{background:#f0b35e;color:#20160a;transform:translateY(-2px);box-shadow:var(--shadow-lg)}
+.btn-ghost{background:transparent;color:#fff;border-color:rgba(255,255,255,.6)}
+.btn-ghost:hover,.btn-ghost:focus{background:rgba(255,255,255,.14);color:#fff;transform:translateY(-2px)}
+.hero-figure{
+  border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow-lg);
+  border:4px solid rgba(255,255,255,.35);
+}
+.hero-figure img{aspect-ratio:4/3;object-fit:cover}
+.hero-stats{display:flex;gap:2rem;margin-top:2rem;flex-wrap:wrap}
+.hero-stats div strong{display:block;font-size:1.6rem;color:var(--accent)}
+.hero-stats div span{font-size:.85rem;color:#cfe6e9}
+
+/* sections */
+section{padding:3.8rem 0}
+.section-head{text-align:center;margin-bottom:2.4rem}
+.section-head h2{font-size:clamp(1.5rem,3vw,2.1rem);margin:0 0 .6rem;color:var(--primary-dark)}
+.section-head p{color:var(--ink-soft);max-width:46rem;margin:0 auto}
+
+/* intro cards */
+.grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:1.4rem}
+.card{
+  background:var(--surface);border-radius:var(--radius);padding:1.6rem;
+  border:1px solid var(--line);box-shadow:var(--shadow);
+  transition:transform .2s,box-shadow .2s,border-color .2s;
+}
+.card:hover{transform:translateY(-5px);box-shadow:var(--shadow-lg);border-color:var(--primary-light)}
+.card h3{margin:.2rem 0 .5rem;font-size:1.12rem;color:var(--primary-dark)}
+.card p{color:var(--ink-soft);font-size:.94rem;margin:0}
+.card .num{font-size:.8rem;font-weight:800;color:var(--accent);letter-spacing:.1em}
+
+/* films */
+.films{background:linear-gradient(180deg,#eef4f5,#f4f7f8)}
+.filter-bar{display:flex;flex-wrap:wrap;gap:.6rem;justify-content:center;margin-bottom:2rem}
+.tag-btn{
+  background:#fff;border:1px solid var(--line);color:var(--ink-soft);
+  padding:.45rem 1.1rem;border-radius:999px;font-size:.9rem;font-weight:600;cursor:pointer;
+  transition:all .18s;
+}
+.tag-btn:hover{border-color:var(--primary-light);color:var(--primary)}
+.tag-btn.active{background:var(--primary);color:#fff;border-color:var(--primary)}
+.search-wrap{display:flex;justify-content:center;margin-bottom:2rem}
+.search-box{
+  position:relative;width:min(460px,94vw);
+}
+.search-box input{
+  width:100%;padding:.75rem 1rem .75rem 2.6rem;border-radius:999px;
+  border:1px solid var(--line);font-size:.95rem;background:#fff;color:var(--ink);
+  transition:border-color .2s,box-shadow .2s;
+}
+.search-box input:focus{border-color:var(--primary-light);box-shadow:0 0 0 4px rgba(28,138,156,.15);outline:none}
+.search-box::before{
+  content:"🔍";position:absolute;left:1rem;top:50%;transform:translateY(-50%);
+  font-size:.9rem;pointer-events:none;
+}
+.filter-empty{grid-column:1/-1;text-align:center;color:var(--ink-soft);padding:2rem 0}
+
+.film-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.6rem}
+.film{
+  background:var(--surface);border-radius:var(--radius);overflow:hidden;
+  border:1px solid var(--line);box-shadow:var(--shadow);
+  display:flex;flex-direction:column;transition:transform .22s,box-shadow .22s;
+}
+.film:hover{transform:translateY(-6px);box-shadow:var(--shadow-lg)}
+.film-thumb{position:relative;overflow:hidden}
+.film-thumb img{width:100%;aspect-ratio:16/10;object-fit:cover;transition:transform .4s}
+.film:hover .film-thumb img{transform:scale(1.06)}
+.film-badge{
+  position:absolute;top:.8rem;left:.8rem;background:rgba(10,67,77,.88);
+  color:#fff;font-size:.75rem;padding:.22rem .7rem;border-radius:999px;font-weight:600;
+}
+.film-body{padding:1.2rem;display:flex;flex-direction:column;gap:.5rem;flex:1}
+.film-body h3{margin:0;font-size:1.08rem;color:var(--primary-dark)}
+.film-body p{font-size:.9rem;color:var(--ink-soft);margin:0;flex:1}
+.film-meta{display:flex;gap:.6rem;font-size:.8rem;color:#7d9298;align-items:center;flex-wrap:wrap}
+.film-actions{display:flex;gap:.6rem;margin-top:.4rem;flex-wrap:wrap}
+.icon-btn{
+  display:inline-flex;align-items:center;gap:.3rem;background:#eef4f5;border:1px solid var(--line);
+  color:var(--ink-soft);font-size:.82rem;padding:.36rem .8rem;border-radius:999px;cursor:pointer;
+  transition:all .18s;
+}
+.icon-btn:hover{background:#e2eef0;color:var(--primary-dark);border-color:var(--primary-light)}
+.icon-btn.liked{background:#fdeceb;color:#c2453b;border-color:#f3c4bf}
+.icon-btn.saved{background:#eaf5e9;color:#2f7d3a;border-color:#bfe0bd}
+
+/* news */
+.news-list{display:grid;grid-template-columns:1.2fr 1fr;gap:1.6rem}
+.news-item{
+  background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.3rem;display:flex;gap:1rem;box-shadow:var(--shadow);
+  transition:border-color .2s,transform .2s;
+}
+.news-item:hover{border-color:var(--primary-light);transform:translateY(-3px)}
+.news-item img{width:120px;flex:0 0 120px;aspect-ratio:1;object-fit:cover;border-radius:10px}
+.news-item h3{margin:0 0 .35rem;font-size:1rem;color:var(--primary-dark)}
+.news-item p{margin:0;font-size:.88rem;color:var(--ink-soft)}
+.news-time{font-size:.78rem;color:#8aa0a6}
+.news-stack{display:flex;flex-direction:column;gap:1.1rem}
+
+/* guide */
+.guide{background:var(--surface);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.guide-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:1.4rem}
+.guide-card{
+  border-left:4px solid var(--accent);background:var(--bg);border-radius:0 var(--radius) var(--radius) 0;
+  padding:1.2rem 1.4rem;
+}
+.guide-card h3{margin:0 0 .4rem;font-size:1.05rem;color:var(--primary-dark)}
+.guide-card p{margin:0;font-size:.92rem;color:var(--ink-soft)}
+
+/* faq */
+.faq-item{
+  background:var(--surface);border:1px solid var(--line);border-radius:12px;
+  margin-bottom:.9rem;overflow:hidden;
+}
+.faq-q{
+  width:100%;text-align:left;background:none;border:0;font-size:1rem;font-weight:700;
+  color:var(--primary-dark);padding:1.05rem 1.3rem;cursor:pointer;display:flex;
+  justify-content:space-between;align-items:center;gap:1rem;
+}
+.faq-q:hover{background:#f1f7f8}
+.faq-q .arrow{transition:transform .25s;color:var(--accent);font-size:1.1rem}
+.faq-item.open .faq-q .arrow{transform:rotate(180deg)}
+.faq-a{
+  max-height:0;overflow:hidden;transition:max-height .3s ease;
+  padding:0 1.3rem;color:var(--ink-soft);font-size:.93rem;
+}
+.faq-item.open .faq-a{padding-bottom:1.1rem}
+
+/* subscribe */
+.subscribe{
+  background:linear-gradient(115deg,#0a434d,#1c8a9c);color:#fff;border-radius:var(--radius);
+  padding:2.6rem 2rem;text-align:center;box-shadow:var(--shadow-lg);
+}
+.subscribe h2{margin:0 0 .6rem;font-size:clamp(1.4rem,3vw,1.9rem)}
+.subscribe p{color:#d5ebee;margin:0 auto 1.6rem;max-width:38rem}
+.sub-form{display:flex;gap:.7rem;justify-content:center;flex-wrap:wrap}
+.sub-form input{
+  padding:.75rem 1.1rem;border-radius:999px;border:0;min-width:min(300px,84vw);font-size:.95rem;
+}
+.sub-form input:focus{outline:3px solid var(--accent);outline-offset:2px}
+.sub-msg{margin-top:1rem;font-size:.9rem;color:var(--accent);min-height:1.4em}
+
+/* footer */
+.site-footer{background:#0a3038;color:#c9dfe2;padding:2.8rem 0 1.4rem}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:1.8rem}
+.site-footer h4{color:#fff;font-size:1rem;margin:0 0 .8rem}
+.site-footer p{font-size:.88rem;margin:0 0 .6rem;color:#a8c8cd}
+.site-footer ul{list-style:none;margin:0;padding:0}
+.site-footer li{margin-bottom:.5rem;font-size:.88rem}
+.site-footer a{color:#c9dfe2}
+.site-footer a:hover{color:var(--accent)}
+.copyright{
+  border-top:1px solid rgba(255,255,255,.12);margin-top:2rem;padding-top:1.2rem;
+  text-align:center;font-size:.82rem;color:#8fb1b7;
+}
+
+/* floating */
+.to-top{
+  position:fixed;right:1.2rem;bottom:1.4rem;width:46px;height:46px;border-radius:50%;
+  background:var(--primary);color:#fff;border:0;font-size:1.1rem;cursor:pointer;
+  box-shadow:var(--shadow-lg);opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;
+  z-index:70;
+}
+.to-top.show{opacity:1;pointer-events:auto}
+.to-top:hover{background:var(--primary-dark);transform:translateY(-3px)}
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);
+  background:rgba(10,48,56,.95);color:#fff;padding:.7rem 1.3rem;border-radius:999px;
+  font-size:.88rem;opacity:0;pointer-events:none;transition:all .3s;z-index:90;
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+
+/* responsive */
+@media (max-width:1024px){
+  .hero-inner{grid-template-columns:1fr;text-align:left}
+  .hero-figure{order:-1}
+  .grid-3,.film-grid{grid-template-columns:repeat(2,1fr)}
+  .footer-grid{grid-template-columns:1fr 1fr}
+  .news-list{grid-template-columns:1fr}
+}
+@media (max-width:768px){
+  .nav-toggle{display:inline-flex}
+  .main-nav{
+    position:absolute;left:0;right:0;top:100%;background:#fff;
+    border-bottom:1px solid var(--line);box-shadow:var(--shadow);
+    display:none;
+  }
+  .main-nav.open{display:block}
+  .main-nav ul{flex-direction:column;gap:0;padding:.6rem 1.2rem 1rem}
+  .main-nav li{border-bottom:1px solid var(--line)}
+  .main-nav li:last-child{border-bottom:0}
+  .main-nav a{display:block;padding:.75rem 0;border-bottom:0}
+  .grid-3,.film-grid,.guide-grid{grid-template-columns:1fr}
+  .hero-inner{padding:3rem 0}
+  .hero-stats{gap:1.2rem}
+  section{padding:2.6rem 0}
+  .footer-grid{grid-template-columns:1fr;gap:1.2rem}
+  .news-item{flex-direction:column}
+  .news-item img{width:100%;flex:none;aspect-ratio:16/9}
+}
+@media (max-width:480px){
+  .hero h1{font-size:1.7rem}
+  .btn{width:100%;justify-content:center}
+  .sub-form input{width:100%}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="container header-inner">
+    <a class="logo" href="#top" aria-label="海角电影首页">海角<span>电影</span></a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav" aria-label="展开或收起导航菜单">☰</button>
+    <nav class="main-nav" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#about">品牌介绍</a></li>
+        <li><a href="#films">精选片单</a></li>
+        <li><a href="#news">影像资讯</a></li>
+        <li><a href="#guide">观影指南</a></li>
+        <li><a href="#faq">常见问题</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="container hero-inner">
+      <div>
+        <h1 id="heroTitle">海角电影：在光影的<em>海角</em>，与好故事相遇</h1>
+        <p>海角电影是一个专注精品影视内容的品牌站，汇聚院线热映、经典重映与独立影像作品，为影迷提供片单推荐、幕后故事与清晰的观影指引。每一次打开海角电影，都是一次值得投入的时光。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#films">浏览海角电影片单</a>
+          <a class="btn btn-ghost" href="#guide">查看观影指南</a>
+        </div>
+        <div class="hero-stats">
+          <div><strong>1,200+</strong><span>累计推荐影片</span></div>
+          <div><strong>86</strong><span>合作影像创作者</span></div>
+          <div><strong>4.8</strong><span>观众综合评分</span></div>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1489599849927-2ee91cede3ba?auto=format&fit=crop&w=900&q=70" alt="海角电影放映厅内的银幕与观众，影片即将开场" loading="eager" width="900" height="675">
+      </figure>
+    </div>
+  </section>
+
+  <section id="about" aria-labelledby="aboutTitle">
+    <div class="container">
+      <div class="section-head">
+        <h2 id="aboutTitle">认识海角电影</h2>
+        <p>我们相信，好的影片值得被认真介绍、被反复讨论。海角电影以内容编辑为核心，把分散的观影信息整理成清晰、可信的推荐体系。</p>
+      </div>
+      <div class="grid-3">
+        <article class="card">
+          <span class="num">01</span>
+          <h3>精选而非堆量</h3>
+          <p>海角电影的片单由编辑团队逐部审看后收录，标注类型、时长与适合的观看场景，让选择变得轻松，而不是在庞大列表里反复犹豫。</p>
+        </article>
+        <article class="card">
+          <span class="num">02</span>
+          <h3>幕后与创作故事</h3>
+          <p>除了正片，我们更关注导演的构思、摄影的风格与音乐的取舍。海角电影的影像资讯栏目，帮你看到银幕之外的真实创作过程。</p>
+        </article>
+        <article class="card">
+          <span class="num">03</span>
+          <h3>与影迷一起讨论</h3>
+          <p>点赞、收藏与评论，是海角电影社区最自然的交流方式。你的真实反馈会进入编辑视野，成为下一期片单的重要参考。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="films" class="films" aria-labelledby="filmsTitle">
+    <div class="container">
+      <div class="section-head">
+        <h2 id="filmsTitle">海角电影精选片单</h2>
+        <p>按类型与主题浏览，支持关键词即时筛选。点击标签切换分类，或在搜索框中输入片名关键词，即可快速找到心仪的海角电影作品。</p>
+      </div>
+
+      <div class="search-wrap">
+        <div class="search-box">
+          <input type="search" id="filmSearch" placeholder="输入片名、类型或关键词筛选海角电影" aria-label="搜索海角电影片单">
+        </div>
+      </div>
+
+      <div class="filter-bar" role="group" aria-label="片单分类筛选">
+        <button class="tag-btn active" data-filter="all">全部</button>
+        <button class="tag-btn" data-filter="剧情">剧情</button>
+        <button class="tag-btn" data-filter="悬疑">悬疑</button>
+        <button class="tag-btn" data-filter="纪录片">纪录片</button>
+        <button class="tag-btn" data-filter="动画">动画</button>
+      </div>
+
+      <div class="film-grid" id="filmGrid">
+
+        <article class="film" data-cat="剧情" data-title="潮汐之间 海角电影 剧情片">
+          <div class="film-thumb">
+            <img src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=800&q=70" alt="海角电影《潮汐之间》海边剧照，浪花拍打礁石" loading="lazy" width="800" height="500">
+            <span class="film-badge">剧情</span>
+          </div>
+          <div class="film-body">
+            <h3>潮汐之间</h3>
+            <p>一部关于海岛年轻摄影师与归乡记者的长篇剧情片，用潮汐的节奏讲述选择与告别。画面克制，情绪却层层推进。</p>
+            <div class="film-meta"><span>118 分钟</span><span>·</span><span>城市与海</span></div>
+            <div class="film-actions">
+              <button class="icon-btn like-btn" data-count="126">👍 点赞 <b>126</b></button>
+              <button class="icon-btn save-btn">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="film" data-cat="悬疑" data-title="雾港来信 海角电影 悬疑片">
+          <div class="film-thumb">
+            <img src="https://images.unsplash.com/photo-1478720568477-152d9b164e26?auto=format&fit=crop&w=800&q=70" alt="海角电影《雾港来信》夜雾中的港口与老式胶片放映机" loading="lazy" width="800" height="500">
+            <span class="film-badge">悬疑</span>
+          </div>
+          <div class="film-body">
+            <h3>雾港来信</h3>
+            <p>三封没有署名的信，把一名退休警探拉回十年前的港口旧案。海角电影评价其为节奏最稳的一部悬疑作品，结局留有余味。</p>
+            <div class="film-meta"><span>104 分钟</span><span>·</span><span>旧案推理</span></div>
+            <div class="film-actions">
+              <button class="icon-btn like-btn" data-count="89">👍 点赞 <b>89</b></button>
+              <button class="icon-btn save-btn">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="film" data-cat="纪录片" data-title="胶片之上 海角电影 纪录片">
+          <div class="film-thumb">
+            <img src="https://images.unsplash.com/photo-1485846234645-a62644f84728?auto=format&fit=crop&w=800&q=70" alt="海角电影《胶片之上》摄影棚内工作人员调试电影摄影机" loading="lazy" width="800" height="500">
+            <span class="film-badge">纪录片</span>
+          </div>
+          <div class="film-body">
+            <h3>胶片之上</h3>
+            <p>跟随三位电影洗印师，记录他们与胶片度过的最后一年。海角电影认为，这是理解影像质感来源最直接的一部纪录片。</p>
+            <div class="film-meta"><span>92 分钟</span><span>·</span><span>幕后纪实</span></div>
+            <div class="film-actions">
+              <button class="icon-btn like-btn" data-count="154">👍 点赞 <b>154</b></button>
+              <button class="icon-btn save-btn">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="film" data-cat="动画" data-title="灯塔小夜 海角电影 动画片">
+          <div class="film-thumb">
+            <img src="https://images.unsplash.com/photo-1470071459604-3b5ec3a7fe05?auto=format&fit=crop&w=800&q=70" alt="海角电影《灯塔小夜》动画场景，海雾中的灯塔与归航渔船" loading="lazy" width="800" height="500">
+            <span class="film-badge">动画</span>
+          </div>
+          <div class="film-body">
+            <h3>灯塔小夜</h3>
+            <p>一个失眠的小男孩与灯塔守望者的约定，用柔和水彩风格讲清楚“长大”这件事。适合与家人一起观看的动画电影。</p>
+            <div class="film-meta"><span>86 分钟</span><span>·</span><span>亲子共赏</span></div>
+            <div class="film-actions">
+              <button class="icon-btn like-btn" data-count="203">👍 点赞 <b>203</b></button>
+              <button class="icon-btn save-btn">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="film" data-cat="剧情" data-title="长夜场记 海角电影 剧情片">
+          <div class="film-thumb">
+            <img src="https://images.unsplash.com/photo-1440404653325-ab127d49abc1?auto=format&fit=crop&w=800&q=70" alt="海角电影《长夜场记》演员在排练现场对台词" loading="lazy" width="800" height="500">
+            <span class="film-badge">剧情</span>
+          </div>
+          <div class="film-body">
+            <h3>长夜场记</h3>
+            <p>话剧团排演最后一个季度的故事。海角电影特别推荐给热爱舞台与幕后的人，台词朴素真挚，情感落点扎实。</p>
+            <div class="film-meta"><span>131 分钟</span><span>·</span><span>舞台人生</span></div>
+            <div class="film-actions">
+              <button class="icon-btn like-btn" data-count="77">👍 点赞 <b>77</b></button>
+              <button class="icon-btn save-btn">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="film" data-cat="纪录片" data-title="山海镜头 海角电影 纪录片">
+          <div class="film-thumb">
+            <img src="https://images.unsplash.com/photo-1452587925148-ce544e77e70d?auto=format&fit=crop&w=800&q=70" alt="海角电影《山海镜头》摄制组在山间架设摄影机" loading="lazy" width="800" height="500">
+            <span class="film-badge">纪录片</span>
+          </div>
+          <div class="film-body">
+            <h3>山海镜头</h3>
+            <p>一支纪录片小组用一年时间穿越海岸线，记录自然光影的变化。海角电影推荐在安静时段观看，画质与配乐都值得细听。</p>
+            <div class="film-meta"><span>98 分钟</span><span>·</span><span>自然影像</span></div>
+            <div class="film-actions">
+              <button class="icon-btn like-btn" data-count="112">👍 点赞 <b>112</b></button>
+              <button class="icon-btn save-btn">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <section id="news" aria-labelledby="newsTitle">
+    <div class="container">
+      <div class="section-head">
+        <h2 id="newsTitle">海角电影影像资讯</h2>
+        <p>片单之外，影像资讯带你了解创作现场、影展动态与放映计划，让海角电影的每一次推荐都有来处可循。</p>
+      </div>
+      <div class="news-list">
+        <article class="news-item">
+          <img src="https://images.unsplash.com/photo-1517604931442-7e0c8ed2963c?auto=format&fit=crop&w=400&q=70" alt="海角电影冬日经典放映季现场，观众入场观影" loading="lazy" width="400" height="400">
+          <div>
+            <span class="news-time">2026年12月20日</span>
+            <h3>冬日经典放映季启动，海角电影上线重映片单</h3>
+            <p>本季共收录十八部重映作品，覆盖剧情、悬疑与纪实三类，海角电影同步整理观影顺序建议与场次信息，方便影迷提前规划。</p>
+          </div>
+        </article>
+        <div class="news-stack">
+          <article class="news-item">
+            <img src="https://images.unsplash.com/photo-1574375927938-d5a98e8ffe85?auto=format&fit=crop&w=300&q=70" alt="海角电影影像工作坊中创作者交流剧本的场景" loading="lazy" width="300" height="300">
+            <div>
+              <span class="news-time">2026年12月11日</span>
+              <h3>影像工作坊开放报名</h3>
+              <p>面向青年创作者，聚焦短片的剪辑节奏与声音设计。</p>
+            </div>
+          </article>
+          <article class="news-item">
+            <img src="https://images.unsplash.com/photo-1460881680858-30d872d5b530?auto=format&fit=crop&w=300&q=70" alt="海角电影夜间放映活动的城市街景海报" loading="lazy" width="300" height="300">
+            <div>
+              <span class="news-time">2026年12月03日</span>
+              <h3>夜间放映活动回顾</h3>
+              <p>海角电影与本地影迷共同完成了三场城市夜间放映。</p>
+            </div>
+          </article>
+          <article class="news-item">
+            <img src="https://images.unsplash.com/photo-1536440136628-849c177e76a1?auto=format&fit=crop&w=300&q=70" alt="海角电影年度片单发布海报，胶片与摄影机元素" loading="lazy" width="300" height="300">
+            <div>
+              <span class="news-time">2026年11月26日</span>
+              <h3>年度片单进入评审阶段</h3>
+              <p>编辑团队结合观众收藏数据，筛选年度二十部作品。</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="guide" class="guide" aria-labelledby="guideTitle">
+    <div class="container">
+      <div class="section-head">
+        <h2 id="guideTitle">海角电影观影指南</h2>
+        <p>不同时间、不同心情，适合的影片并不相同。以下四条建议，帮助你把海角电影的片单用得更舒服。</p>
+      </div>
+      <div class="guide-grid">
+        <article class="guide-card">
+          <h3>优先看时长与情绪强度</h3>
+          <p>工作日的晚间更适合九十分钟以内的作品，周末则留出完整时段给长篇剧情。海角电影每部影片都标注了时长与节奏提示，先看这两项再决定，能明显减少选片负担。</p>
+        </article>
+        <article class="guide-card">
+          <h3>用收藏建立自己的片单</h3>
+          <p>在片单卡片上点击收藏，海角电影会记住你的偏好，后续推荐会更贴近你的口味。收藏数量也会成为编辑判断内容价值的重要依据。</p>
+        </article>
+        <article class="guide-card">
+          <h3>关注幕后再看正片</h3>
+          <p>先了解摄影风格与创作动机，再看影片，会发现很多细节设计更有意思。海角电影的影像资讯栏目会持续更新这类信息，适合观影前后各读一篇。</p>
+        </article>
+        <article class="guide-card">
+          <h3>留一点时间给评论</h3>
+          <p>看完之后写下三句话，记录最打动你的一个镜头。这种习惯让海角电影的社区讨论更有内容，也让下一次观影更有期待。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq" aria-labelledby="faqTitle">
+    <div class="container">
+      <div class="section-head">
+        <h2 id="faqTitle">关于海角电影的常见问题</h2>
+        <p>浏览前先看看这些问题的答案，可以帮助你更快上手海角电影的各项功能。</p>
+      </div>
+      <div class="faq-list">
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">海角电影的片单多久更新一次？<span class="arrow">▾</span></button>
+          <div class="faq-a"><p>海角电影每周更新一次精选片单，每月发布一次主题合集。遇到影展或重映季，会额外增加专题页面，方便影迷集中浏览。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">收藏和点赞的数据会被记录吗？<span class="arrow">▾</span></button>
+          <div class="faq-a"><p>当前页面的点赞与收藏会即时显示状态变化，用于帮助你快速标记喜欢的作品。编辑团队也会参考整体热度，调整后续海角电影的推荐顺序。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">海角电影适合哪些观众？<span class="arrow">▾</span></button>
+          <div class="faq-a"><p>无论你是每周固定观影的重度影迷，还是偶尔找个周末放松的普通观众，海角电影都提供了时长、类型与情绪强度标注，帮助你按需选择。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">如何获取海角电影的最新资讯？<span class="arrow">▾</span></button>
+          <div class="faq-a"><p>你可以在页面下方订阅海角电影的更新提醒，也可以定期查看影像资讯栏目。片单与放映计划都会同步更新，不会遗漏重要信息。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section aria-labelledby="subTitle">
+    <div class="container">
+      <div class="subscribe">
+        <h2 id="subTitle">订阅海角电影更新提醒</h2>
+        <p>留下邮箱，第一时间收到海角电影的新片单、重映信息与影像资讯。我们只发送与观影有关的内容。</p>
+        <form class="sub-form" id="subForm" novalidate>
+          <input type="email" id="subEmail" placeholder="请输入你的邮箱地址" aria-label="订阅邮箱">
+          <button class="btn btn-primary" type="submit">立即订阅</button>
+        </form>
+        <p class="sub-msg" id="subMsg" role="status" aria-live="polite"></p>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <h4>海角电影</h4>
+        <p>专注精品影视内容的品牌官方站，用编辑的耐心整理片单，用影迷的热情交换观点。海角电影愿做你选片路上值得信任的一站。</p>
+      </div>
+      <div>
+        <h4>快捷导航</h4>
+        <ul>
+          <li><a href="#about">品牌介绍</a></li>
+          <li><a href="#films">精选片单</a></li>
+          <li><a href="#news">影像资讯</a></li>
+          <li><a href="#guide">观影指南</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>内容栏目</h4>
+        <ul>
+          <li><a href="#films">剧情与悬疑</a></li>
+          <li><a href="#films">纪录片观察</a></li>
+          <li><a href="#films">动画片单</a></li>
+          <li><a href="#faq">常见问题</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>联系我们</h4>
+        <ul>
+          <li>邮箱：hello@haijiao-dianying.example</li>
+          <li>地址：滨海影像中心区</li>
+          <li>内容更新：2026年12月24日</li>
+        </ul>
+      </div>
+    </div>
+    <p class="copyright">© 2026 海角电影 版权所有 · 本站内容为品牌展示与观影资讯整理</p>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" aria-label="回到页面顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  // 移动端导航折叠
+  var navToggle=document.getElementById('navToggle');
+  var mainNav=document.getElementById('mainNav');
+  navToggle.addEventListener('click',function(){
+    var open=mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded',open?'true':'false');
+  });
+  mainNav.querySelectorAll('a').forEach(function(a){
+    a.addEventListener('click',function(){
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+    });
+  });
+
+  // Toast
+  var toast=document.getElementById('toast');
+  var toastTimer=null;
+  function showToast(msg){
+    toast.textContent=msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer=setTimeout(function(){toast.classList.remove('show');},2000);
+  }
+
+  // 片单筛选 + 搜索
+  var grid=document.getElementById('filmGrid');
+  var films=Array.prototype.slice.call(grid.querySelectorAll('.film'));
+  var tagBtns=document.querySelectorAll('.tag-btn');
+  var searchInput=document.getElementById('filmSearch');
+  var activeFilter='all';
+
+  function applyFilter(){
+    var kw=(searchInput.value||'').trim().toLowerCase();
+    var visible=0;
+    films.forEach(function(f){
+      var cat=f.getAttribute('data-cat');
+      var title=(f.getAttribute('data-title')||'').toLowerCase();
+      var text=f.textContent.toLowerCase();
+      var matchCat=(activeFilter==='all'||cat===activeFilter);
+      var matchKw=(kw===''||title.indexOf(kw)>-1||text.indexOf(kw)>-1);
+      var show=matchCat&&matchKw;
+      f.style.display=show?'':'none';
+      if(show)visible++;
+    });
+    var empty=grid.querySelector('.filter-empty');
+    if(visible===0){
+      if(!empty){
+        empty=document.createElement('p');
+        empty.className='filter-empty';
+        empty.textContent='暂时没有匹配的海角电影作品，试试其他关键词或切换分类。';
+        grid.appendChild(empty);
+      }
+    }else if(empty){empty.remove();}
+  }
+
+  tagBtns.forEach(function(btn){
+    btn.addEventListener('click',function(){
+      tagBtns.forEach(function(b){b.classList.remove('active');});
+      btn.classList.add('active');
+      activeFilter=btn.getAttribute('data-filter');
+      applyFilter();
+    });
+  });
+  searchInput.addEventListener('input',applyFilter);
+
+  // 点赞 + 收藏
+  document.addEventListener('click',function(e){
+    var likeBtn=e.target.closest('.like-btn');
+    if(likeBtn){
+      var b=likeBtn.querySelector('b');
+      var n=parseInt(likeBtn.getAttribute('data-count'),10)||0;
+      if(likeBtn.classList.contains('liked')){
+        likeBtn.classList.remove('liked');
+        n--;b.textContent=n;
+        likeBtn.setAttribute('data-count',n);
+      }else{
+        likeBtn.classList.add('liked');
+        n++;b.textContent=n;
+        likeBtn.setAttribute('data-count',n);
+        showToast('已为这部海角电影点赞');
+      }
+      return;
+    }
+    var saveBtn=e.target.closest('.save-btn');
+    if(saveBtn){
+      var on=saveBtn.classList.toggle('saved');
+      saveBtn.innerHTML=on?'★ 已收藏':'☆ 收藏';
+      showToast(on?'已加入海角电影收藏夹':'已取消收藏');
+    }
+  });
+
+  // FAQ 折叠
+  document.querySelectorAll('.faq-q').forEach(function(q){
+    q.addEventListener('click',function(){
+      var item=q.parentElement;
+      var open=item.classList.toggle('open');
+      q.setAttribute('aria-expanded',open?'true':'false');
+      var ans=item.querySelector('.faq-a');
+      ans.style.maxHeight=open?(ans.scrollHeight+'px'):'0px';
+    });
+  });
+
+  // 订阅表单前端反馈
+  var subForm=document.getElementById('subForm');
+  var subEmail=document.getElementById('subEmail');
+  var subMsg=document.getElementById('subMsg');
+  subForm.addEventListener('submit',function(e){
+    e.preventDefault();
+    var v=(subEmail.value||'').trim();
+    if(!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(v)){
+      subMsg.textContent='请输入有效的邮箱地址，再订阅海角电影更新。';
+      subMsg.style.color='#ffd7a0';
+      return;
+    }
+    subMsg.textContent='订阅成功，海角电影的新片单会第一时间送达。';
+    subMsg.style.color='#ffd7a0';
+    subEmail.value='';
+    showToast('订阅成功，感谢关注海角电影');
+  });
+
+  // 回到顶部
+  var toTop=document.getElementById('toTop');
+  window.addEventListener('scroll',function(){
+    if(window.scrollY>520){toTop.classList.add('show');}
+    else{toTop.classList.remove('show');}
+  });
+  toTop.addEventListener('click',function(){
+    window.scrollTo({top:0,behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
