@@ -1,0 +1,652 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>精品传媒旗舰店_正版图书与数字期刊_官方旗舰购书</title>
+<meta name="description" content="精品传媒旗舰店官方站点，提供正版图书、数字期刊与订阅套餐，支持在线下单、库存查询与会员专属折扣，发货与售后全程可查。">
+<meta name="keywords" content="精品传媒旗舰店,正版图书,数字期刊,订阅套餐">
+<meta name="author" content="精品传媒旗舰店">
+<meta name="robots" content="index,follow">
+<meta property="og:title" content="精品传媒旗舰店_正版图书与数字期刊_官方旗舰购书">
+<meta property="og:description" content="精品传媒旗舰店官方站点，正版图书、数字期刊与订阅套餐，在线下单、库存查询与会员专属折扣。" >
+<meta property="og:type" content="website">
+<link rel="canonical" href="/">
+<style>
+:root{
+  --brand:#1f6f5c;
+  --brand-dark:#154b3f;
+  --brand-light:#e8f2ee;
+  --accent:#c98b2e;
+  --accent-soft:#fdf3e2;
+  --ink:#1b2321;
+  --muted:#5c6a66;
+  --line:#dbe5e1;
+  --bg:#f6faf8;
+  --card:#ffffff;
+  --radius:14px;
+  --shadow:0 6px 22px rgba(21,75,63,.10);
+  --max:1180px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:1rem;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand-dark);text-decoration:none}
+a:hover{color:var(--accent)}
+h1,h2,h3{line-height:1.35;margin:0 0 .6em}
+h2{font-size:clamp(1.4rem,2.4vw,1.9rem);font-weight:700}
+h3{font-size:clamp(1.08rem,1.6vw,1.28rem);font-weight:700}
+p{margin:0 0 1em}
+.wrap{width:min(92%,var(--max));margin-inline:auto}
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(246,250,248,.94);
+  backdrop-filter:blur(9px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;gap:1rem;flex-wrap:wrap;padding:.75rem 0}
+.logo{
+  font-size:1.18rem;font-weight:800;letter-spacing:.5px;color:var(--brand-dark);
+  display:flex;align-items:center;gap:.45rem;
+}
+.logo span.dot{width:10px;height:10px;border-radius:50%;background:var(--accent);display:inline-block}
+.nav-toggle{
+  margin-left:auto;display:inline-flex;flex-direction:column;gap:5px;
+  background:none;border:1px solid var(--line);border-radius:10px;padding:.55rem .6rem;cursor:pointer;
+}
+.nav-toggle i{display:block;width:20px;height:2px;background:var(--brand-dark);border-radius:2px;transition:.25s}
+.nav-toggle[aria-expanded="true"] i:nth-child(1){transform:translateY(7px) rotate(45deg)}
+.nav-toggle[aria-expanded="true"] i:nth-child(2){opacity:0}
+.nav-toggle[aria-expanded="true"] i:nth-child(3){transform:translateY(-7px) rotate(-45deg)}
+.nav{display:none;width:100%;}
+.nav.open{display:block}
+.nav ul{list-style:none;display:flex;flex-direction:column;gap:.2rem;margin:.5rem 0 .3rem;padding:0}
+.nav a{display:block;padding:.55rem .7rem;border-radius:9px;color:var(--ink);font-weight:600;font-size:.98rem}
+.nav a:hover,.nav a:focus-visible{background:var(--brand-light);color:var(--brand-dark);outline:none}
+/* hero */
+.hero{
+  position:relative;overflow:hidden;
+  background:linear-gradient(135deg,#1f6f5c 0%,#154b3f 55%,#0f3a31 100%);
+  color:#eaf5f1;padding:clamp(2.4rem,6vw,4.6rem) 0;
+}
+.hero::after{
+  content:"";position:absolute;inset:auto -10% -40% auto;width:60vw;height:60vw;max-width:640px;max-height:640px;
+  background:radial-gradient(circle,rgba(201,139,46,.34),transparent 62%);border-radius:50%;
+}
+.hero-grid{position:relative;z-index:1;display:grid;gap:2rem}
+.hero .badge{
+  display:inline-block;background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.28);
+  color:#fff;font-size:.82rem;letter-spacing:.08em;padding:.28rem .8rem;border-radius:999px;margin-bottom:1rem;
+}
+.hero h1{font-size:clamp(1.65rem,4vw,2.6rem);color:#fff;margin-bottom:.7rem}
+.hero p{color:#cfe6de;max-width:46rem}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.8rem;margin-top:1.4rem}
+.btn{
+  display:inline-block;padding:.72rem 1.4rem;border-radius:999px;font-weight:700;font-size:.96rem;
+  border:1px solid transparent;cursor:pointer;transition:transform .2s,box-shadow .2s,background .2s;
+}
+.btn-primary{background:var(--accent);color:#20160a}
+.btn-primary:hover{background:#e0a244;transform:translateY(-2px);box-shadow:0 8px 20px rgba(201,139,46,.35)}
+.btn-ghost{background:transparent;border-color:rgba(255,255,255,.5);color:#fff}
+.btn-ghost:hover{background:rgba(255,255,255,.12)}
+.metrics{display:grid;grid-template-columns:repeat(auto-fit,minmax(120px,1fr));gap:1rem;margin-top:2rem}
+.metric{background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.16);border-radius:var(--radius);padding:.9rem 1rem}
+.metric b{display:block;font-size:1.4rem;color:#fff;line-height:1.2}
+.metric small{color:#bcd8cf;font-size:.82rem}
+/* sections */
+section{padding:clamp(2.2rem,5vw,3.8rem) 0}
+.section-head{margin-bottom:1.8rem}
+.section-head .eyebrow{color:var(--accent);font-weight:700;font-size:.85rem;letter-spacing:.12em}
+.section-head p{color:var(--muted);max-width:52rem}
+/* books / products */
+.filters{display:flex;flex-wrap:wrap;gap:.55rem;margin-bottom:1.5rem}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--muted);border-radius:999px;
+  padding:.4rem 1rem;font-size:.9rem;cursor:pointer;transition:.2s;font-weight:600;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand-dark)}
+.chip.active{background:var(--brand);border-color:var(--brand);color:#fff}
+.grid-cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:1.3rem}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;
+  display:flex;flex-direction:column;transition:transform .25s,box-shadow .25s,border-color .25s;
+}
+.card:hover,.card:focus-within{transform:translateY(-5px);box-shadow:var(--shadow);border-color:#bfd8d0}
+.card-media{aspect-ratio:16/10;background:var(--brand-light);overflow:hidden}
+.card-media img{width:100%;height:100%;object-fit:cover;transition:transform .5s}
+.card:hover .card-media img{transform:scale(1.06)}
+.card-body{padding:1.05rem 1.1rem 1.2rem;display:flex;flex-direction:column;gap:.5rem;flex:1}
+.tag{display:inline-block;font-size:.75rem;background:var(--accent-soft);color:#8b5c12;border-radius:6px;padding:.12rem .5rem;font-weight:700;align-self:flex-start}
+.card h3{margin:0;font-size:1.05rem}
+.card p{color:var(--muted);font-size:.92rem;margin:0}
+.price{font-weight:800;color:var(--brand-dark);font-size:1.02rem}
+.price del{color:#9aa8a4;font-weight:400;font-size:.85rem;margin-left:.4rem}
+.card-foot{margin-top:auto;display:flex;align-items:center;justify-content:space-between;gap:.6rem;flex-wrap:wrap}
+.icon-btn{
+  background:#fff;border:1px solid var(--line);border-radius:999px;padding:.35rem .8rem;font-size:.85rem;
+  color:var(--muted);cursor:pointer;font-weight:600;display:inline-flex;align-items:center;gap:.35rem;transition:.2s;
+}
+.icon-btn:hover{border-color:var(--brand);color:var(--brand-dark)}
+.icon-btn.liked{background:#fdecef;border-color:#e2a3b2;color:#b5345a}
+.icon-btn.saved{background:var(--brand-light);border-color:#a9c9c0;color:var(--brand-dark)}
+.shortcut{white-space:nowrap}
+/* feature */
+.feature-grid{display:grid;gap:1.2rem;grid-template-columns:repeat(auto-fit,minmax(240px,1fr))}
+.feature{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.4rem}
+.feature .num{font-size:1.7rem;font-weight:800;color:var(--brand);opacity:.55;line-height:1}
+.feature h3{margin:.6rem 0 .4rem}
+.feature p{color:var(--muted);font-size:.94rem;margin:0}
+/* split */
+.split{display:grid;gap:2rem;grid-template-columns:1fr;align-items:center}
+.split figure{margin:0;border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow)}
+.split figcaption{font-size:.84rem;color:var(--muted);padding:.6rem .9rem;background:#fff;border-top:1px solid var(--line)}
+.checks{list-style:none;padding:0;margin:1.1rem 0 0;display:grid;gap:.6rem}
+.checks li{display:flex;gap:.6rem;align-items:flex-start;font-size:.96rem}
+.checks li::before{content:"✓";flex:0 0 auto;width:20px;height:20px;border-radius:50%;background:var(--brand-light);color:var(--brand-dark);display:grid;place-items:center;font-size:.75rem;font-weight:800;margin-top:.25rem}
+/* news */
+.news-grid{display:grid;gap:1.2rem;grid-template-columns:repeat(auto-fit,minmax(260px,1fr))}
+.news{background:#fff;border:1px solid var(--line);border-left:4px solid var(--brand);border-radius:10px;padding:1.1rem 1.2rem}
+.news time{font-size:.8rem;color:var(--accent);font-weight:700;letter-spacing:.03em}
+.news h3{font-size:1rem;margin:.35rem 0 .4rem}
+.news p{font-size:.9rem;color:var(--muted);margin:0}
+/* faq */
+.faq{background:#fff;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden}
+.faq details{border-bottom:1px solid var(--line)}
+.faq details:last-child{border-bottom:none}
+.faq summary{
+  cursor:pointer;padding:1.05rem 1.2rem;font-weight:700;font-size:.98rem;list-style:none;
+  display:flex;justify-content:space-between;gap:1rem;align-items:center;transition:background .2s;
+}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"＋";color:var(--brand);font-weight:800;transition:transform .25s}
+.faq details[open] summary::after{content:"－"}
+.faq summary:hover{background:var(--brand-light)}
+.faq .answer{padding:0 1.2rem 1.1rem;color:var(--muted);font-size:.94rem}
+/* subscribe strip */
+.cta{
+  background:linear-gradient(135deg,var(--brand-light),#ffffff);
+  border:1px solid var(--line);border-radius:var(--radius);padding:clamp(1.4rem,4vw,2.4rem);
+  display:grid;gap:1.2rem;grid-template-columns:1fr;align-items:center;
+}
+.cta form{display:flex;flex-wrap:wrap;gap:.7rem}
+.cta input[type=email]{
+  flex:1 1 220px;padding:.75rem 1rem;border:1px solid var(--line);border-radius:999px;font-size:.95rem;font-family:inherit;
+  background:#fff;color:var(--ink);
+}
+.cta input[type=email]:focus{outline:2px solid var(--brand);outline-offset:2px;border-color:var(--brand)}
+.form-msg{font-size:.88rem;color:var(--brand-dark);font-weight:600;min-height:1.2em}
+/* footer */
+.site-footer{background:#123c33;color:#c6ded7;padding:2.6rem 0 1.6rem;margin-top:1rem}
+.footer-grid{display:grid;gap:1.6rem;grid-template-columns:repeat(auto-fit,minmax(200px,1fr))}
+.site-footer h3{color:#fff;font-size:1rem;margin-bottom:.6rem}
+.site-footer p,.site-footer li{font-size:.9rem;color:#a9c8c0}
+.site-footer ul{list-style:none;padding:0;margin:0;display:grid;gap:.35rem}
+.site-footer a{color:#cfe6de}
+.site-footer a:hover{color:#f5c983}
+.footer-bottom{border-top:1px solid rgba(255,255,255,.12);margin-top:2rem;padding-top:1rem;display:flex;flex-wrap:wrap;gap:.6rem;justify-content:space-between;font-size:.83rem;color:#8fb3aa}
+/* toast + back to top */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);opacity:0;pointer-events:none;
+  background:#123c33;color:#fff;padding:.7rem 1.3rem;border-radius:999px;font-size:.9rem;font-weight:600;
+  transition:.3s;z-index:90;box-shadow:0 10px 24px rgba(0,0,0,.22);
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.to-top{
+  position:fixed;right:1.1rem;bottom:1.4rem;width:44px;height:44px;border-radius:50%;
+  background:var(--brand);color:#fff;border:none;cursor:pointer;font-size:1.1rem;
+  opacity:0;pointer-events:none;transition:.3s;z-index:80;box-shadow:var(--shadow);
+}
+.to-top.show{opacity:1;pointer-events:auto}
+.to-top:hover{background:var(--brand-dark)}
+.sr-only{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+@media (min-width:768px){
+  .nav-toggle{display:none}
+  .nav{display:block!important;width:auto;margin-left:auto}
+  .nav ul{flex-direction:row;gap:.25rem;margin:0}
+  .nav a{padding:.5rem .8rem;font-size:.94rem}
+  .hero-grid{grid-template-columns:1.15fr .85fr;align-items:center}
+  .split{grid-template-columns:1fr 1fr}
+  .split.reverse figure{order:2}
+  .cta{grid-template-columns:1.4fr 1fr}
+}
+@media (min-width:1024px){
+  .grid-cards{grid-template-columns:repeat(3,1fr)}
+  .metrics{grid-template-columns:repeat(4,1fr)}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important;scroll-behavior:auto!important}
+}
+</style>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"Store",
+  "name":"精品传媒旗舰店",
+  "description":"精品传媒旗舰店官方站点，提供正版图书、数字期刊与年度订阅套餐，支持在线下单、会员折扣与售后保障。",
+  "url":"/",
+  "telephone":"400-806-6688",
+  "address":{"@type":"PostalAddress","streetAddress":"建国路88号精品传媒大厦12层","addressLocality":"北京市","addressCountry":"CN"},
+  "openingHours":"Mo-Su 09:00-21:00",
+  "priceRange":"¥39-¥698",
+  "aggregateRating":{"@type":"AggregateRating","ratingValue":"4.8","reviewCount":"1264"},
+  "brand":{"@type":"Brand","name":"精品传媒"}
+}
+</script>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="logo" href="#top"><span class="dot"></span>精品传媒旗舰店</a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav" aria-label="展开导航菜单">
+      <i></i><i></i><i></i>
+    </button>
+    <nav class="nav" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#selection">精选书单</a></li>
+        <li><a href="#service">购物服务</a></li>
+        <li><a href="#editorial">编辑部观察</a></li>
+        <li><a href="#faq">常见问题</a></li>
+        <li><a href="#subscribe">订阅资讯</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+  <section class="hero">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="badge">官方直营 · 正版保障 · 全年无休</span>
+        <h1>精品传媒旗舰店：把值得反复阅读的内容送到书桌前</h1>
+        <p>精品传媒旗舰店是精品传媒集团唯一的官方线上直营门店，集中呈现旗下的图书、杂志、数字期刊与年度订阅套餐。所有商品均由出版社直发，支持防伪查询、七天无理由退换与延后发货，让每一次购书都稳妥安心。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#selection">浏览精选书单</a>
+          <a class="btn btn-ghost" href="#subscribe">订阅最新资讯</a>
+        </div>
+        <div class="metrics">
+          <div class="metric"><b>1200+</b><small>在售正版书目</small></div>
+          <div class="metric"><b>48小时</b><small>平均出库时效</small></div>
+          <div class="metric"><b>4.8分</b><small>用户综合评分</small></div>
+          <div class="metric"><b>9年</b><small>官方直营经验</small></div>
+        </div>
+      </div>
+      <figure class="hero-fig" style="margin:0">
+        <img src="https://images.unsplash.com/photo-1512820790803-83ca734da794?auto=format&fit=crop&w=900&q=70" alt="精品传媒旗舰店图书陈列架，摆放正版图书与期刊" loading="eager" width="900" height="600">
+      </figure>
+    </div>
+  </section>
+
+  <section id="selection">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">SELECTION / 精选书单</span>
+        <h2>精品传媒旗舰店本周主推内容</h2>
+        <p>我们按照阅读场景把商品分为杂志期刊、非虚构图书、数字订阅与礼盒套装四类。以下均为出版社直供版本，点击分类标签可快速筛选，点击收藏可保存到心愿单。</p>
+      </div>
+      <div class="filters" id="filters" role="group" aria-label="商品分类筛选">
+        <button class="chip active" data-cat="all">全部</button>
+        <button class="chip" data-cat="magazine">杂志期刊</button>
+        <button class="chip" data-cat="book">非虚构图书</button>
+        <button class="chip" data-cat="digital">数字订阅</button>
+        <button class="chip" data-cat="box">礼盒套装</button>
+      </div>
+      <div class="grid-cards" id="cardGrid">
+        <article class="card" data-cat="magazine">
+          <div class="card-media"><img src="https://images.unsplash.com/photo-1481277542470-605612bd2d61?auto=format&fit=crop&w=700&q=70" alt="精品传媒旗舰店主推杂志期刊合订本封面" loading="lazy" width="700" height="438"></div>
+          <div class="card-body">
+            <span class="tag">杂志期刊</span>
+            <h3>年度合订本 · 城市观察卷</h3>
+            <p>一整年的深度报道重新编排，附赠独家影像别册，适合收藏与长期查阅。</p>
+            <div class="card-foot">
+              <span class="price">¥168<del>¥198</del></span>
+              <button class="icon-btn like" data-count="86">赞 86</button>
+            </div>
+          </div>
+        </article>
+        <article class="card" data-cat="book">
+          <div class="card-media"><img src="https://images.unsplash.com/photo-1495446815901-a7297e633e8d?auto=format&fit=crop&w=700&q=70" alt="精品传媒旗舰店非虚构图书与手写批注阅读场景" loading="lazy" width="700" height="438"></div>
+          <div class="card-body">
+            <span class="tag">非虚构图书</span>
+            <h3>长篇非虚构 · 变迁中的小镇</h3>
+            <p>历时三年的田野记录，采访七十二位当事人，讲述一座小镇的产业与生活史。</p>
+            <div class="card-foot">
+              <span class="price">¥79<del>¥96</del></span>
+              <button class="icon-btn like" data-count="142">赞 142</button>
+            </div>
+          </div>
+        </article>
+        <article class="card" data-cat="digital">
+          <div class="card-media"><img src="https://images.unsplash.com/photo-1519681393784-d120267933ba?auto=format&fit=crop&w=700&q=70" alt="精品传媒旗舰店数字期刊在平板设备上的阅读界面" loading="lazy" width="700" height="438"></div>
+          <div class="card-body">
+            <span class="tag">数字订阅</span>
+            <h3>数字期刊年卡 · 全平台通读</h3>
+            <p>手机、平板与桌面端同步阅读，支持离线下载与往期回溯，续订自动延长期限。</p>
+            <div class="card-foot">
+              <span class="price">¥298<del>¥360</del></span>
+              <button class="icon-btn like" data-count="203">赞 203</button>
+            </div>
+          </div>
+        </article>
+        <article class="card" data-cat="box">
+          <div class="card-media"><img src="https://images.unsplash.com/photo-1544716278-ca5e3f4abd8c?auto=format&fit=crop&w=700&q=70" alt="精品传媒旗舰店礼盒套装包装与附赠书签" loading="lazy" width="700" height="438"></div>
+          <div class="card-body">
+            <span class="tag">礼盒套装</span>
+            <h3>编辑部好物礼盒 · 四季版</h3>
+            <p>四本主题图书搭配手账本与定制书签，礼盒内附编辑手写推荐卡，适合赠礼。</p>
+            <div class="card-foot">
+              <span class="price">¥258<del>¥298</del></span>
+              <button class="icon-btn like" data-count="97">赞 97</button>
+            </div>
+          </div>
+        </article>
+        <article class="card" data-cat="book">
+          <div class="card-media"><img src="https://images.unsplash.com/photo-1521587760476-6c12a4b040da?auto=format&fit=crop&w=700&q=70" alt="精品传媒旗舰店书架上的摄影画册与图文图书" loading="lazy" width="700" height="438"></div>
+          <div class="card-body">
+            <span class="tag">非虚构图书</span>
+            <h3>影像集 · 二十四节气里的中国</h3>
+            <p>用二百六十幅纪实摄影与短散文记录节气变化，纸张与印刷沿用艺术画册标准。</p>
+            <div class="card-foot">
+              <span class="price">¥129<del>¥158</del></span>
+              <button class="icon-btn like" data-count="118">赞 118</button>
+            </div>
+          </div>
+        </article>
+        <article class="card" data-cat="magazine">
+          <div class="card-media"><img src="https://images.unsplash.com/photo-1497633762265-9d179a990aa6?auto=format&fit=crop&w=700&q=70" alt="精品传媒旗舰店期刊封面与桌面阅读角" loading="lazy" width="700" height="438"></div>
+          <div class="card-body">
+            <span class="tag">杂志期刊</span>
+            <h3>双月刊订阅 · 半年六期</h3>
+            <p>每期围绕一个城市议题展开，随刊附赠主题地图折页与栏目索引，可指定起订月份。</p>
+            <div class="card-foot">
+              <span class="price">¥138<del>¥168</del></span>
+              <button class="icon-btn like" data-count="164">赞 164</button>
+            </div>
+          </div>
+        </article>
+        <article class="card" data-cat="digital">
+          <div class="card-media"><img src="https://images.unsplash.com/photo-1456513080510-7bf3a84b82f8?auto=format&fit=crop&w=700&q=70" alt="精品传媒旗舰店数字期刊专题页面与关键词检索" loading="lazy" width="700" height="438"></div>
+          <div class="card-body">
+            <span class="tag">数字订阅</span>
+            <h3>专题数据库 · 单人季度卡</h3>
+            <p>开放近十年专题报道的检索权限，支持全文搜索与引用导出，适合研究与写作。</p>
+            <div class="card-foot">
+              <span class="price">¥149<del>¥188</del></span>
+              <button class="icon-btn like" data-count="131">赞 131</button>
+            </div>
+          </div>
+        </article>
+        <article class="card" data-cat="box">
+          <div class="card-media"><img src="https://images.unsplash.com/photo-1491841550275-ad7854e35ca6?auto=format&fit=crop&w=700&q=70" alt="精品传媒旗舰店阅读礼盒与文创文具组合" loading="lazy" width="700" height="438"></div>
+          <div class="card-body">
+            <span class="tag">礼盒套装</span>
+            <h3>编辑部阅读礼盒 · 起程版</h3>
+            <p>两本入门图书加一张年度资讯门票，包装可回收，附赠防伪与售后说明卡。</p>
+            <div class="card-foot">
+              <span class="price">¥198<del>¥238</del></span>
+              <button class="icon-btn like" data-count="75">赞 75</button>
+            </div>
+          </div>
+        </article>
+        <article class="card" data-cat="book">
+          <div class="card-media"><img src="https://images.unsplash.com/photo-1476275466078-4007374efbbe?auto=format&fit=crop&w=700&q=70" alt="精品传媒旗舰店非虚构图书内页版式细节" loading="lazy" width="700" height="438"></div>
+          <div class="card-body">
+            <span class="tag">非虚构图书</span>
+            <h3>行业访谈录 · 手艺人的十年</h3>
+            <p>记录三十六位手艺人从学徒到独立经营的转折点，附工艺流程插图与年表。</p>
+            <div class="card-foot">
+              <span class="price">¥88<del>¥108</del></span>
+              <button class="icon-btn like" data-count="109">赞 109</button>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="service" style="background:#fff;border-block:1px solid var(--line)">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">SERVICE / 购物服务</span>
+        <h2>在精品传媒旗舰店购书，流程清晰可查</h2>
+        <p>官方直营意味着商品来源、物流节点与售后责任都在同一条链条上。我们把用户最关心的五个环节全部写成公开承诺。</p>
+      </div>
+      <div class="feature-grid">
+        <div class="feature"><div class="num">01</div><h3>出版社直发</h3><p>商品从集团仓库直接出库，减少中间流转，包装采用防潮加厚纸箱，书角单独护角处理。</p></div>
+        <div class="feature"><div class="num">02</div><h3>正版防伪可查</h3><p>每一件图书与期刊封底均附防伪标签，扫码即可核验批次与印刷信息，支持留档记录。</p></div>
+        <div class="feature"><div class="num">03</div><h3>七天无理由退换</h3><p>不影响二次销售的前提下支持退换，订阅类商品在开通前可无损取消，流程在订单页一键发起。</p></div>
+        <div class="feature"><div class="num">04</div><h3>订阅可暂停</h3><p>期刊订阅支持中途暂停与延长，出差或换地址期间可申请顺延，到期前会提前提醒续订。</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="editorial">
+    <div class="wrap">
+      <div class="split">
+        <figure>
+          <img src="https://images.unsplash.com/photo-1507842217343-583bb7270b66?auto=format&fit=crop&w=800&q=70" alt="精品传媒旗舰店编辑部审读稿件与校对现场" loading="lazy" width="800" height="520">
+          <figcaption>编辑部审读与版式校对现场，每期内容至少经过三轮校核。</figcaption>
+        </figure>
+        <div>
+          <span class="eyebrow" style="color:var(--accent);font-weight:700;font-size:.85rem;letter-spacing:.12em">EDITORIAL / 编辑部观察</span>
+          <h2>为什么精品传媒旗舰店坚持做“慢一点”的内容</h2>
+          <p>在过去一年里，精品传媒旗舰店上新了四十六种图书与九期期刊。我们没有追逐热点选题，而是把编辑周期拉长，让采访对象有时间复核事实，让摄影师有时间等待光线，让校对有时间读完每一段长文。</p>
+          <ul class="checks">
+            <li>每期期刊设独立选题小组，采编与设计同处一室完成版式讨论。</li>
+            <li>非虚构图书实行双责编制，事实核查与文字打磨由不同编辑负责。</li>
+            <li>数字期刊与原刊同源同版，在线检索不改变原有版式与图注。</li>
+            <li>读者的勘误会汇总进再版说明，具体条目随重印批次公开。</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section style="background:#fff;border-block:1px solid var(--line)">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">NEWS / 资讯动态</span>
+        <h2>精品传媒旗舰店近期动态</h2>
+        <p>门店活动、书目变动与订阅政策更新，都在这里同步发布。</p>
+      </div>
+      <div class="news-grid">
+        <article class="news">
+          <time datetime="2026-12-18">2026年12月18日</time>
+          <h3>冬季书目调整完成</h3>
+          <p>精品传媒旗舰店完成本季度书目梳理，新增十四种非虚构作品，并对部分旧版进行补印。</p>
+        </article>
+        <article class="news">
+          <time datetime="2026-12-09">2026年12月9日</time>
+          <h3>数字阅读器兼容性升级</h3>
+          <p>数字期刊阅读端更新至新版本，优化了弱网环境下的翻页加载，并新增期刊目次快速定位。</p>
+        </article>
+        <article class="news">
+          <time datetime="2026-11-27">2026年11月27日</time>
+          <h3>年度订阅用户权益说明</h3>
+          <p>年度订阅用户可在会员中心领取编辑部内部通讯与往期抽印本，权益随订阅周期自动生效。</p>
+        </article>
+        <article class="news">
+          <time datetime="2026-11-12">2026年11月12日</time>
+          <h3>仓储履约时效优化</h3>
+          <p>华东与华南分拨中心启用新的分拣流程，订单平均出库时效缩短至四十八小时以内。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">FAQ / 常见问题</span>
+        <h2>关于购买与订阅的十个解答</h2>
+        <p>点击问题即可展开答案，若仍有疑问可在页面底部留言，客服会在工作日二十四小时内回复。</p>
+      </div>
+      <div class="faq">
+        <details open>
+          <summary>精品传媒旗舰店是官方唯一门店吗？</summary>
+          <div class="answer">是的。精品传媒旗舰店由集团直营，商品由出版社仓库直发，可通过封底防伪标签核验来源。</div>
+        </details>
+        <details>
+          <summary>数字期刊订阅后可以下载离线阅读吗？</summary>
+          <div class="answer">可以。在阅读端打开期号后选择下载，下载内容在订阅有效期内可随时离线浏览，到期后需续订才能继续访问。</div>
+        </details>
+        <details>
+          <summary>纸刊订阅能否更换收货地址？</summary>
+          <div class="answer">可以。在下一期发货前于订单页修改地址即可生效，已出库的期号无法更改，建议提前三天下单变更。</div>
+        </details>
+        <details>
+          <summary>购买礼盒是否会单独开具发票？</summary>
+          <div class="answer">支持。下单时填写发票抬头与税号，电子发票会在签收后三日内发送至预留邮箱。</div>
+        </details>
+        <details>
+          <summary>图书出现印刷或装订问题如何处理？</summary>
+          <div class="answer">拍照上传问题页面与防伪标签，客服核实后优先补寄新书，旧书无需寄回，避免额外运费。</div>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <section id="subscribe">
+    <div class="wrap">
+      <div class="cta">
+        <div>
+          <h2>订阅精品传媒旗舰店资讯</h2>
+          <p style="color:var(--muted);margin:0">每周一推送新书上架、期刊目次与订阅优惠，内容简短，可随时退订。提交邮箱即可获得首单立减提示。</p>
+        </div>
+        <form id="subForm" novalidate>
+          <label class="sr-only" for="email">邮箱地址</label>
+          <input id="email" type="email" name="email" placeholder="请输入邮箱，例如 name@example.com" required>
+          <button class="btn btn-primary" type="submit">立即订阅</button>
+          <span class="form-msg" id="subMsg" role="status" aria-live="polite"></span>
+        </form>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h3>精品传媒旗舰店</h3>
+        <p>正版图书、杂志期刊与数字订阅的官方直营门店，为长期阅读提供稳定可靠的内容供给。</p>
+      </div>
+      <div>
+        <h3>站内导航</h3>
+        <ul>
+          <li><a href="#selection">精选书单</a></li>
+          <li><a href="#service">购物服务</a></li>
+          <li><a href="#editorial">编辑部观察</a></li>
+          <li><a href="#faq">常见问题</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>服务支持</h3>
+        <ul>
+          <li>客服热线：400-806-6688</li>
+          <li>服务时间：09:00—21:00</li>
+          <li>门店地址：建国路88号精品传媒大厦12层</li>
+        </ul>
+      </div>
+      <div>
+        <h3>购买须知</h3>
+        <ul>
+          <li>所有商品支持防伪核验</li>
+          <li>七天无理由退换</li>
+          <li>订阅可暂停与顺延</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 精品传媒旗舰店 版权所有</span>
+      <span>精品传媒旗舰店 · 正版图书 · 数字期刊 · 年度订阅</span>
+    </div>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<button class="to-top" id="toTop" aria-label="回到页面顶部">↑</button>
+
+<script>
+(function(){
+  var toggle=document.getElementById('navToggle');
+  var nav=document.getElementById('mainNav');
+  toggle.addEventListener('click',function(){
+    var open=nav.classList.toggle('open');
+    toggle.setAttribute('aria-expanded',open?'true':'false');
+  });
+  nav.addEventListener('click',function(e){
+    if(e.target.tagName==='A' && window.innerWidth<768){
+      nav.classList.remove('open');
+      toggle.setAttribute('aria-expanded','false');
+    }
+  });
+
+  var toast=document.getElementById('toast'),tid;
+  function showToast(msg){
+    toast.textContent=msg;
+    toast.classList.add('show');
+    clearTimeout(tid);
+    tid=setTimeout(function(){toast.classList.remove('show');},2200);
+  }
+
+  var chips=document.querySelectorAll('.chip');
+  var cards=document.querySelectorAll('#cardGrid .card');
+  chips.forEach(function(c){
+    c.addEventListener('click',function(){
+      chips.forEach(function(x){x.classList.remove('active');});
+      c.classList.add('active');
+      var cat=c.dataset.cat,count=0;
+      cards.forEach(function(card){
+        var ok=(cat==='all'||card.dataset.cat===cat);
+        card.style.display=ok?'':'none';
+        if(ok)count++;
+      });
+      showToast('已筛选出 '+count+' 件商品');
+    });
+  });
+
+  document.querySelectorAll('.like').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var liked=btn.classList.toggle('liked');
+      var base=parseInt(btn.dataset.count,10);
+      var now=base+(liked?1:0);
+      btn.textContent=(liked?'已赞 ':'赞 ')+now;
+      showToast(liked?'已加入喜欢':'已取消喜欢');
+    });
+  });
+
+  var toTop=document.getElementById('toTop');
+  window.addEventListener('scroll',function(){
+    toTop.classList.toggle('show',window.scrollY>420);
+  },{passive:true});
+  toTop.addEventListener('click',function(){
+    window.scrollTo({top:0,behavior:'smooth'});
+  });
+
+  var form=document.getElementById('subForm');
+  var msg=document.getElementById('subMsg');
+  form.addEventListener('submit',function(e){
+    e.preventDefault();
+    var v=document.getElementById('email').value.trim();
+    var ok=/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(v);
+    msg.textContent=ok?'订阅成功，首单立减提示已发送至邮箱。':'邮箱格式有误，请检查后重新提交。';
+    msg.style.color=ok?'#154b3f':'#b5345a';
+    if(ok){form.reset();showToast('订阅成功，感谢关注精品传媒旗舰店');}
+  });
+})();
+</script>
+</body>
+</html>
